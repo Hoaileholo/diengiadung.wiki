@@ -1,0 +1,1 @@
+Loa Bluetooth Mini Xiaomi XiaoAI cổng sạc Type-C giá tốt, thời gian phát nhạc ~ 6h, công suất 2W, dung lượng pin 480mAh, loại pin Lithium. Điều khiển bằng giọng nói thông qua Xiao AI. Chuẩn kết nối Bluetooth 5.0. Trả lời điện thoại chỉ với 1 nút nhấn. Tìm hiểu ngay: https://gigadigital.vn/loa-tai-nghe/loa-bluetooth-mini-xiaomi-xiaoai 
