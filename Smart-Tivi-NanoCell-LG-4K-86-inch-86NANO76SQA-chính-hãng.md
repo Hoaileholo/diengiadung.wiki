@@ -1,0 +1,1 @@
+Smart Tivi NanoCell LG 4K 86 inch 86NANO76SQA chính hãng, bán giá tốt.  86NANO76SQA sở hữu màn hình LED nền (Direct LED), độ phân giải 4K, hệ điều hành WebOS 22, bộ xử lý α7 Gen5 AI 4K, sử dụng công nghệ hình ảnh Active HDR, HDR10 Pro, dải màu rộng Nano Color, tích hợp Al Tin Q. Tìm hiểu chi tiết: https://gigadigital.vn/smart-tv/smart-tivi-nanocell-lg-4k-86-inch-86nano76sqa
